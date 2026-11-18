@@ -1,0 +1,21 @@
+# Python environments and cache files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Git metadata is read-only in this workspace
+.git/
+
+# Local Streamlit secrets
+.streamlit/secrets.toml
+
+# Source and user-level data that contains direct or linkable identifiers
+EduPro_Integrated.csv
+EduPro Online Platform.xlsx - Transactions.csv
+EduPro Online Platform.xlsx - Users.csv
+Users_Cleaned.csv
+Users_With_AgeGroup.csv
+Untitled.ipynb

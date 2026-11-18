@@ -1,0 +1,32 @@
+CourseCategory,CourseLevel,Enrollments
+Artificial Intelligence,Beginner,500
+Artificial Intelligence,Intermediate,329
+Business,Advanced,514
+Business,Beginner,168
+Business,Intermediate,151
+Cybersecurity,Advanced,163
+Cybersecurity,Beginner,179
+Cybersecurity,Intermediate,477
+Data Science,Advanced,166
+Data Science,Beginner,369
+Data Science,Intermediate,381
+Design,Advanced,672
+Design,Beginner,155
+Digital Marketing,Advanced,288
+Digital Marketing,Beginner,359
+Digital Marketing,Intermediate,161
+Finance,Advanced,172
+Finance,Beginner,348
+Finance,Intermediate,344
+Machine Learning,Advanced,323
+Machine Learning,Beginner,155
+Machine Learning,Intermediate,341
+Marketing,Advanced,498
+Marketing,Intermediate,308
+Programming,Beginner,657
+Programming,Intermediate,149
+Project Management,Advanced,167
+Project Management,Beginner,351
+Project Management,Intermediate,311
+Web Development,Advanced,512
+Web Development,Beginner,332

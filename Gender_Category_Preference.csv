@@ -1,0 +1,25 @@
+Gender,CourseCategory,Enrollments,Gender Total,Preference Percentage
+Female,Artificial Intelligence,413,5078,8.13
+Female,Business,418,5078,8.23
+Female,Cybersecurity,430,5078,8.47
+Female,Data Science,479,5078,9.43
+Female,Design,424,5078,8.35
+Female,Digital Marketing,417,5078,8.21
+Female,Finance,451,5078,8.88
+Female,Machine Learning,403,5078,7.94
+Female,Marketing,385,5078,7.58
+Female,Programming,420,5078,8.27
+Female,Project Management,425,5078,8.37
+Female,Web Development,413,5078,8.13
+Male,Artificial Intelligence,416,4922,8.45
+Male,Business,415,4922,8.43
+Male,Cybersecurity,389,4922,7.9
+Male,Data Science,437,4922,8.88
+Male,Design,403,4922,8.19
+Male,Digital Marketing,391,4922,7.94
+Male,Finance,413,4922,8.39
+Male,Machine Learning,416,4922,8.45
+Male,Marketing,421,4922,8.55
+Male,Programming,386,4922,7.84
+Male,Project Management,404,4922,8.21
+Male,Web Development,431,4922,8.76

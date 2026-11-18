@@ -1,0 +1,16 @@
+AgeGroup,CourseLevel,Enrollments
+Below 18,Advanced,534
+Below 18,Beginner,501
+Below 18,Intermediate,434
+18-25,Advanced,1300
+18-25,Beginner,1345
+18-25,Intermediate,1087
+26-35,Advanced,1641
+26-35,Beginner,1727
+26-35,Intermediate,1431
+36-45,Advanced,0
+36-45,Beginner,0
+36-45,Intermediate,0
+46+,Advanced,0
+46+,Beginner,0
+46+,Intermediate,0
