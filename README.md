@@ -27,7 +27,7 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-streamlit run app.py
+streamlit run app1.py
 ```
 
 Streamlit prints the local address when the app starts. By default, it is <http://localhost:8501>.
@@ -39,7 +39,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-streamlit run app.py
+streamlit run app1.py
 ```
 
 ## Dashboard data
@@ -57,7 +57,7 @@ CourseCategory, CourseLevel, CourseType
 
 ## Project files
 
-- `app.py`: Streamlit application.
+- `app1.py`: Streamlit application.
 - `EduPro_Integrated_Public.csv`: sanitized fallback dataset used by the published dashboard.
 - `EduPro_Integrated.csv`, user-level source extracts, and `Untitled.ipynb` are local analysis files and are excluded from the GitHub commit because they contain or may display identifying user data.
 - Other CSV files: prepared summary outputs for age, gender, course category, course level, and course type.
